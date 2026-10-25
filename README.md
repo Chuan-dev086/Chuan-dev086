@@ -22,126 +22,84 @@ I'm a Software Engineering Student from FORWARD COLLEGE. I'm currently learning 
 ---
 
 ## 💻 𝓣𝓮𝓬𝓱 𝓢𝓽𝓪𝓬𝓴
+ 
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Material-UI](https://img.shields.io/badge/Material--UI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-FF6B9D?style=flat-square&logo=ollama&logoColor=white)
+ 
 
-### Frontend
-
-<div align="center">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Material--UI-007FFF?style=flat-square&logo=mui&logoColor=white" alt="Material-UI" />
-</div>
-
-### Backend
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/REST%20API-FF6B6B?style=flat-square&logo=api&logoColor=white" alt="REST API" />
-</div>
-
-### Database & Tools
-
-<div align="center">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Ollama-FF6B9D?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-</div>
 
 ---
 
 ## 🏆 𝔉𝔢𝔞𝔱𝔲𝔯𝔢𝔡 𝔓𝔯𝔬𝔧𝔢𝔠𝔱𝔰
 
-### 1. 🔐 Password Hasher & Verifier
-
-**Description**: A full-stack password hashing and verification tool with secure bcrypt encryption and user-friendly interface
-
-**Tech Stack**: Node.js | Express.js | bcryptjs | HTML5 | CSS3 | JavaScript
-
-**[View Repository](https://github.com/Chuan-dev086/Password-Hasher-Verifier)** ← Click Here
-
-**Key Features**:
-- ✨ Industry-standard bcrypt hashing with Salt Rounds = 10
-- 🔒 Secure server-side verification without storing plain text passwords
-- 📋 Input sanitization to prevent whitespace errors
-- 💾 One-click copy feature for seamless workflow
-- 🎨 Clean and intuitive user interface
-
----
-
-### 2. 🏠 Simple Housing Loan Calculator
-
-**Description**: A Python-based housing loan calculator supporting two repayment methods with intuitive GUI interface
-
-**Tech Stack**: Python | tkinter | NumPy
-
-**[View Repository](https://github.com/Chuan-dev086/Housing-Loan-Calculator)** ← Click Here
-
-**Key Features**:
-- 💰 Equal principal and interest repayment (等额本息)
-- 📊 Equal principal repayment calculation (等额本金)
-- 🎯 Quick calculation of monthly payment, total payment, and total interest
-- 🔄 Dropdown menu for easy repayment method selection
-- 📈 Real-time calculation results
-
----
-
-### 3. 🤖 Local AI Chat
-
-**Description**: A full-stack AI chatbot powered by Ollama with specialized models for different chat modes. Completely offline, no external API calls required.
-
-**Tech Stack**: Node.js | Express | React | Vite | Material-UI | Ollama (Local LLM)
-
-**[View Repository](https://github.com/Chuan-dev086/Local-AI-chat)** ← Click Here
-
-**Key Features**:
+### 🤖 Local AI Chat
+ 
+A full-stack AI chatbot powered by Ollama, with specialized models for different chat modes. It runs completely offline, with no external API calls.
+ 
+**Tech Stack:** Node.js · Express · React · Vite · Material-UI · Ollama
+ 
+**Key Features**
 - 🧠 Multi-turn conversations with session-based memory
-- ⚡ Completely offline — no external API calls
+- ⚡ Completely offline, no API keys needed
+- 🤖 Specialized models: `qwen3:4b` for general chat, `qwen2.5-coder:3b` for programming
 - 🎯 Real-time feedback with loading indicators
-- 🤖 Specialized models: qwen3:4b for General Chat, qwen2.5-coder:3b for Programming
 - 🔄 One-click "New Chat" for fresh conversations
-- 📦 Simple setup, ready to use in minutes
-- 🔌 Extensible architecture for custom models
+- 🔌 Extensible architecture for adding custom models
+[**View Repository →**](https://github.com/Chuan-dev086/Local-AI-chat)
+ 
+---
+
+### 📱 MyFirstMobileApp
+ 
+My first Android app, built while learning Android development. A simple to-do list that taught me the basics of modern declarative UI.
+ 
+**Tech Stack:** Kotlin · Jetpack Compose (Material 3) · Coroutines
+ 
+**Key Features**
+- ✅ Add tasks to a to-do list
+- 🗑️ Tap a task to delete it
+- ↩️ Snackbar notification on delete, with an "Undo" option to restore the item
+**What I learned:** state management with `State` and `mutableStateListOf`, building UI with Compose, and handling async actions with Coroutines.
+ 
+[**View Repository →**](https://github.com/Chuan-dev086/MyFirstMobileApp)
+
 
 ---
 
-> 👀 **[View all projects on GitHub →](https://github.com/Chuan-dev086)**
+>👀 **[View all projects on GitHub →](https://github.com/Chuan-dev086)**
 
 ---
 
 ## 🎯 What I'm Currently Doing
 
-- ✅ **Frontend Development** — Building responsive UIs with React, HTML, CSS, Bootstrap
-- ✅ **Backend Development** — Server-side logic with Node.js, Express, and Python
-- ✅ **Full Stack Solutions** — End-to-end application development
-- ✅ **Database Design** — MySQL, MongoDB, data modeling and optimization
-- ✅ **Web Optimization** — Performance tuning and best practices
-- ✅ **RESTful API Design** — Building scalable and maintainable APIs
+- 🤖 **Building Local AI Chat**: a full-stack, fully offline chatbot with React, Express and Ollama
+- 📱 **Learning Android development**: Kotlin and Jetpack Compose, starting with small apps like MyFirstMobileApp
+- 🔐 **Practicing backend fundamentals**: REST API design and authentication with Express.js
+- 🗄️ **Exploring MongoDB**: data modeling for chat history and sessions
 
 ---
 
 ## 🎓 Learning Goals (Q4 2026)
-
-- ✍️ **Master Express.js Middleware Architecture**
-  - Goal: Build a production-ready authentication system
-  - Timeline: October 2026
-  - Progress: 60% (JWT basics done, testing phase now)
-
-- 🗄️ **MongoDB Advanced Queries & Indexing**
-  - Goal: Optimize Local AI Chat database queries
-  - Timeline: November 2026
-  - Expected Impact: 50% faster chat retrieval
-
-- 🔐 **Backend Security & API Best Practices**
-  - Goal: Implement rate limiting, input validation, error handling
-  - Timeline: December 2026
-  - Why: Ensure production-ready security for my APIs
+ 
+- ✍️ **Express.js middleware architecture**: build a production-ready authentication system
+- 🗄️ **MongoDB queries & indexing**: optimize data retrieval in Local AI Chat
+- 🔐 **Backend security**: rate limiting, input validation and error handling
+- 📱 **Android development**: go beyond the basics with navigation, local storage and API calls
 
 ---
 
@@ -177,18 +135,18 @@ I'm always open to interesting projects and collaboration opportunities. Whether
 
 ## 📚 My Skills Summary
 
-| Category     | Skills                                           |
-| ------------ | ------------------------------------------------ |
-| **Frontend** | React, HTML5, CSS3, Bootstrap, Responsive Design, Vite, Material-UI |
-| **Backend**  | Node.js, Express.js, Python, PHP, REST APIs, Ollama |
-| **Database** | MySQL, MongoDB, Data Modeling, Query Optimization|
-| **Tools**    | Git, VS Code, Postman, Ollama, Axios            |
-| **Concepts** | Full Stack Development, API Design, Web Security |
+| Category | Skills |
+|----------|--------|
+| **Web Frontend** | React, HTML5, CSS3, Bootstrap, Vite, Material-UI |
+| **Mobile** | Kotlin, Jetpack Compose, Material 3, Coroutines |
+| **Backend** | Node.js, Express.js, Python, PHP, REST APIs |
+| **Database** | MySQL, MongoDB |
+| **Tools** | Git, VS Code, Android Studio, Postman, Ollama |
 
 ---
 
 <div align="center">
   <i>⭐ If you find my work interesting, consider giving some of my repos a star! It means a lot.</i>
   
-  **Last Updated**: September 2026 | **Status**: Actively Building 🚀
+  **Last Updated**: October 2026 | **Status**: Actively Building 🚀
 </div>
