@@ -14,8 +14,9 @@
 
 I'm a third-semester Software Engineering student at **Forward College**, focused on full-stack web development and Android development. I enjoy turning ideas into clean, functional software and learning new technologies along the way.
 
-- Currently building **Local AI Chat**, a fully offline chatbot powered by Ollama
+- Currently building **Local AI Chat**, a fully local chatbot with RAG, powered by Ollama
 - Learning **Android development with Kotlin** and Jetpack Compose
+- Exploring **game development with Unity and C#**
 - Interested in backend architecture, containerization and open source
 - Reach me at **choon3406@gmail.com**
 
@@ -26,6 +27,7 @@ I'm a third-semester Software Engineering student at **Forward College**, focuse
 **Languages**
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -43,8 +45,10 @@ I'm a third-semester Software Engineering student at **Forward College**, focuse
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
 
 **Tools**
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
@@ -58,11 +62,13 @@ I'm a third-semester Software Engineering student at **Forward College**, focuse
 
 | Category | Technologies |
 |----------|--------------|
-| **Languages** | Kotlin, JavaScript, Python, PHP, HTML5, CSS3 |
+| **Languages** | Kotlin, JavaScript, C#, Python, PHP, HTML5, CSS3 |
+| **Game Dev** | Unity 6, URP (2D), 2D Tilemap |
 | **Web Frontend** | React, Vite, Material UI, Bootstrap |
 | **Mobile** | Jetpack Compose, Material 3, Coroutines |
-| **Backend** | Node.js, Express.js, REST APIs |
-| **Database** | MongoDB, MySQL |
+| **Backend** | Node.js, Express.js, REST APIs, JWT authentication |
+| **Database** | MongoDB (Mongoose), MySQL, Qdrant (vector DB) |
+| **AI / LLM** | Ollama, RAG, embeddings, vision models |
 | **DevOps & Tools** | Docker, Git, Postman, Axios, Ollama |
 | **IDEs** | Android Studio, IntelliJ IDEA, VS Code |
 
@@ -71,39 +77,45 @@ I'm a third-semester Software Engineering student at **Forward College**, focuse
 ## Featured Projects
 
 ### Local AI Chat
-A full-stack AI chatbot powered by Ollama that runs completely offline, with specialized models for different chat modes.
+A fully local, private AI chat app with RAG over your own documents. Chats, embeddings and model inference never leave your machine, with no cloud APIs or API keys.
 
-**Stack:** Node.js · Express · React · Vite · Material UI · Ollama
+**Stack:** React 19 · Vite · Material UI · Node.js · Express 5 · MongoDB (Mongoose) · Qdrant · Ollama · Docker
 
-- Multi-turn conversations with session-based memory
-- Fully offline, no API keys or external calls
-- Specialized models: `qwen3:4b` for general chat, `qwen2.5-coder:3b` for programming
-- Extensible architecture for adding custom models
+- **Real-time streaming** over NDJSON, with stop, regenerate and message editing
+- **RAG knowledge base**: upload PDF, Markdown, TXT or CSV files, embedded with `nomic-embed-text` into Qdrant, with cited sources shown under each answer
+- **Project workspaces** with their own instructions, files and project-scoped retrieval
+- **Vision support**: image uploads are routed automatically to a vision model (`qwen2.5vl` / `llava`)
+- **Per-chat model selection** from installed Ollama models, with automatic fallback
+- **MongoDB persistence** for sessions and messages, plus pinning, search and Markdown export
+- Custom system prompt templates, tunable generation parameters, and backend/frontend tests
 
 [View Repository →](https://github.com/Chuan-dev086/Local-AI-chat)
 
-### Password Hasher & Verifier
-A full-stack tool for securely hashing and verifying passwords with bcrypt.
+### Idol Vote Hub
+A full-stack K-pop fan voting platform built with the MERN stack, where fans earn hearts and spend them voting for idols in time-limited polls.
 
-**Stack:** Node.js · Express.js · bcryptjs · HTML5 · CSS3 · JavaScript
+**Stack:** React 19 · Vite · Material UI · React Router · Node.js · Express 5 · MongoDB (Mongoose) · JWT · bcryptjs
 
-- Industry-standard bcrypt hashing (10 salt rounds)
-- Server-side verification without storing plain-text passwords
-- Input sanitization to prevent whitespace errors
-- One-click copy for a smooth workflow
+- **JWT authentication** with bcrypt-hashed passwords and protected routes
+- **Heart economy**: daily check-in rewards (+50 hearts every 24h), spent to vote in polls
+- **Time-limited polls** with status handling and vote transaction records
+- **Admin dashboard** to manage idols, agencies, polls and users
+- **Role-based access control** separating admin and user actions
 
-[View Repository →](https://github.com/Chuan-dev086/Password-Hasher)
+[View Repository →](https://github.com/Chuan-dev086/K-pop-idol-voting-platform)
 
-### MyFirstMobileApp
-My first Android app: a to-do list built to learn modern declarative UI.
+### UnityFirstGame *(in progress)*
+A 2D top-down shooter prototype built with Unity 6: clear a procedurally generated room of enemies, collect coins, then step through the portal to the next room.
 
-**Stack:** Kotlin · Jetpack Compose (Material 3) · Coroutines
+**Stack:** Unity 6 · C# · Universal Render Pipeline (2D) · 2D Tilemap · TextMesh Pro
 
-- Add tasks and tap to delete
-- Snackbar with "Undo" to restore deleted items
-- Practiced state management with `mutableStateListOf` and async handling with Coroutines
+- **Player control**: physics-based WASD movement, mouse aiming and shooting
+- **Two enemy types**: a melee chaser with knockback and hit flash, and a ranged mage that keeps its distance and fires projectiles
+- **Procedural room generation** with walls and randomly placed obstacles
+- **Game loop**: enemy spawner, portal that opens once the room is cleared, magnetized coin pickups
+- **Game feel**: health bar, screen shake on damage, follow camera with map bounds
 
-[View Repository →](https://github.com/Chuan-dev086/MyFirstMobileApp)
+[View Repository →](https://github.com/Chuan-dev086/UnityFirstGame)
 
 [View all projects →](https://github.com/Chuan-dev086?tab=repositories)
 
