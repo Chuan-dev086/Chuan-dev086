@@ -104,18 +104,7 @@ A full-stack K-pop fan voting platform built with the MERN stack, where fans ear
 
 [View Repository →](https://github.com/Chuan-dev086/K-pop-idol-voting-platform)
 
-### UnityFirstGame *(in progress)*
-A 2D top-down shooter prototype built with Unity 6: clear a procedurally generated room of enemies, collect coins, then step through the portal to the next room.
 
-**Stack:** Unity 6 · C# · Universal Render Pipeline (2D) · 2D Tilemap · TextMesh Pro
-
-- **Player control**: physics-based WASD movement, mouse aiming and shooting
-- **Two enemy types**: a melee chaser with knockback and hit flash, and a ranged mage that keeps its distance and fires projectiles
-- **Procedural room generation** with walls and randomly placed obstacles
-- **Game loop**: enemy spawner, portal that opens once the room is cleared, magnetized coin pickups
-- **Game feel**: health bar, screen shake on damage, follow camera with map bounds
-
-[View Repository →](https://github.com/Chuan-dev086/UnityFirstGame)
 
 [View all projects →](https://github.com/Chuan-dev086?tab=repositories)
 
